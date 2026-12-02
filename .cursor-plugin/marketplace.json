@@ -1,0 +1,12 @@
+{
+  "name": "norrin-diagram-plugins",
+  "owner": { "name": "Norrin" },
+  "plugins": [
+    {
+      "name": "norrin-diagram-builder",
+      "description": "Reusable architecture diagram agent and skills.",
+      "version": "0.1.0",
+      "source": "."
+    }
+  ]
+}

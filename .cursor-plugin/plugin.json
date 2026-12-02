@@ -1,0 +1,6 @@
+{
+  "name": "norrin-diagram-builder",
+  "description": "Create and incrementally maintain native draw.io architecture diagrams using Norrin conventions.",
+  "version": "0.1.0",
+  "author": { "name": "Norrin" }
+}
